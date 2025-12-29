@@ -1,0 +1,16 @@
+{
+    "custom_trains": {
+        "alcaf_train": {
+            "name": "SouthEdge-XueYan",
+            "color": "#7EE07E",
+            "base_train_type": "a_train_ael",
+            "texture_id": "mtr:southedge/a_train_ael_gen.png"
+        },
+        "southedge_train": {
+            "name": "SouthEdge Express",
+            "color": "#FF6E00",
+            "base_train_type": "class_802_gwr",
+            "texture_id": "mtr:southedge/class_802_org.png"
+        }
+    }
+}
